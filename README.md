@@ -13,19 +13,11 @@ User authentication is required before Poetry can reach the required repositorie
 
 ### Authenticating the Python Upstream
 
-Poetry reads credentials from a `~/.netrc` file, which should be created with restrictive permissions.
+Use the `poetry config` command to ensure poetry can access the BHPC python repositories.
+You will be prompted to provide your authentication token.
 
 ```shell
-touch ~/.netrc
-chmod 600 ~/.netrc
-```
-
-Add an entry for the registry, replacing the placeholders with your credentials:
-
-```
-machine artifacts.bhpc.dev
-login <username>
-password <password>
+poetry config http-basic.bhpc-pypi <username>
 ```
 
 ### Installing Project Dependencies
