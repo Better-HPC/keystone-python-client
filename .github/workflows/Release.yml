@@ -42,7 +42,7 @@ jobs:
 
   publish:
     name: Publish
-    needs: [ version, build ]
+    needs: [ version, test ]
     uses: ./.github/workflows/Publish.yml
     secrets: inherit
     permissions:
