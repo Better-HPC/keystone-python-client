@@ -26,22 +26,23 @@ jobs:
           fi
 
           echo "version=$version" >> "$GITHUB_OUTPUT"
-  
-  test:
-    name: Test
-    uses: ./.github/workflows/Test.yml
-    secrets: inherit
 
   build:
     name: Build
-    needs: [version, test]
+    needs: version
     uses: ./.github/workflows/Build.yml
     with:
       version: ${{ needs.version.outputs.version }}
 
+  test:
+    name: Test
+    needs: build
+    uses: ./.github/workflows/Test.yml
+    secrets: inherit
+
   publish:
     name: Publish
-    needs: [ version, build ]
+    needs: [ version, test ]
     uses: ./.github/workflows/Publish.yml
     secrets: inherit
     permissions:
