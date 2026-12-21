@@ -6,12 +6,14 @@ build-backend = "poetry.core.masonry.api"
 name = "keystone-api-client"
 version = "0.0.0"
 readme = "README.md"
+license = "GPL-3.0-only"
 description = "Python client for the Keystone API"
 authors = [{ name = "Better HPC LLC" }]
 keywords = ["Better", "HPC", "keystone", "api", "client"]
 requires-python = ">=3.11,<4"
 classifiers = [
     "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Natural Language :: English",
     "Programming Language :: Python",
     "Programming Language :: Python :: 3",
