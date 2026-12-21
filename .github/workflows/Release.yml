@@ -46,7 +46,6 @@ jobs:
     uses: ./.github/workflows/Publish.yml
     secrets: inherit
     permissions:
-      id-token: write
       contents: read
     with:
       version: ${{ needs.version.outputs.version }}

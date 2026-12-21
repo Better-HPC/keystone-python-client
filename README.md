@@ -8,20 +8,6 @@ For the full Keystone project documentation, see [keystone.bhpc.dev](https://key
 ## Developer Setup
 
 This project uses the [Poetry](https://python-poetry.org/) package manager for Python.
-Upstream dependencies are sourced from the BHPC artifact registry.
-User authentication is required before Poetry can reach the required repositories.
-
-### Authenticating the Python Upstream
-
-Use the `poetry config` command to ensure poetry can access the BHPC python repositories.
-You will be prompted to provide your authentication token.
-
-```shell
-poetry config http-basic.bhpc-pypi <username>
-```
-
-### Installing Project Dependencies
-
 To initialize a new environment, start by defining your desired Python interpreter:
 
 ```shell

@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 import httpx
 
 from keystone_client.http import AsyncHTTPClient
-from tests.unit_tests import utils
+from tests import utils
 
 
 @patch("httpx.AsyncClient")

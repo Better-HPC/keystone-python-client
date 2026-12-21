@@ -39,11 +39,9 @@ jobs:
           path: dist
 
       - name: Publish package
-        run: poetry publish --repository bhpc
+        run: poetry publish
         env:
-          POETRY_REPOSITORIES_BHPC_URL: https://artifacts.bhpc.dev/pypi/keystone-python-client/
-          POETRY_HTTP_BASIC_BHPC_USERNAME: ${{ secrets.ARTIFACT_REGISTRY_USERNAME }}
-          POETRY_HTTP_BASIC_BHPC_PASSWORD: ${{ secrets.ARTIFACT_REGISTRY_PASSWORD }}
+          POETRY_PYPI_TOKEN_PYPI: ${{ secrets.PYPI_API_TOKEN }}
 
   trigger-docs:
     name: Trigger Docs
