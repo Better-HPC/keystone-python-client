@@ -8,7 +8,7 @@ from urllib.parse import urljoin
 import httpx
 
 from keystone_client.http import HTTPClient
-from tests.unit_tests import utils
+from tests import utils
 
 
 class CloseAtExit(TestCase):
